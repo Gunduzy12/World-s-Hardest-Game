@@ -1,0 +1,5 @@
+{
+  "name": "World's Hardest Game Clone",
+  "description": "A challenging web-based game where you control a red square, avoid blue obstacles, and collect yellow coins to complete levels. Inspired by 'The World's Hardest Game'.",
+  "requestFramePermissions": []
+}
