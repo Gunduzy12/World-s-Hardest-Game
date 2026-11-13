@@ -1,58 +1,62 @@
-# 🔴 World's Hardest Game (React Edition)
+<div align="center">
 
-Bu proje, ünlü **World's Hardest Game** oyununun, modern web teknolojileri (**React & TypeScript**) kullanılarak **sıfırdan geliştirilmiş** (built from scratch) özel bir versiyonudur.
+<img src="assets/banner.svg" alt="World's Hardest Game React sürümü" width="100%" />
 
-Oyun motoru, fizik hesaplamaları ve çarpışma mantığı (collision detection) herhangi bir hazır oyun kütüphanesi kullanılmadan, saf TypeScript ve React Hook'ları ile mimari edilmiştir.
+# World's Hardest Game (React Sürümü)
 
-![React](https://img.shields.io/badge/React-18-blue?logo=react)
-![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue?logo=typescript)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-3.0-38b2ac?logo=tailwind-css)
-![Vite](https://img.shields.io/badge/Build-Vite-purple?logo=vite)
+**Hareketli engellerden kaçıp jetonları toplayarak bitişe ulaştığınız, sıfırdan yazılmış canvas oyunu.**
 
-## 🎮 Oynanış ve Mekanik
+![React](https://img.shields.io/badge/React_19-20232a?style=flat-square&logo=react&logoColor=61dafb)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646cff?style=flat-square&logo=vite&logoColor=white)
+![Canvas](https://img.shields.io/badge/HTML5-Canvas-e34f26?style=flat-square&logo=html5&logoColor=white)
 
-Amaç: Kırmızı kareyi kontrol ederek, hareketli mavi düşmanlara çarpmadan yeşil bitiş alanına ulaşmaktır.
+</div>
 
-![Game Preview](https://via.placeholder.com/800x400/1a1a1a/ffffff?text=Oyun+Ekran+Goruntusu)
+## Oyun Hakkında
 
-## 🚀 Teknik Özellikler
+Kırmızı kareyi yönetirsiniz; amaç mavi engellere çarpmadan tüm sarı jetonları toplayıp yeşil bitiş bölgesine ulaşmaktır. Bir engele çarptığınızda bölüm baştan başlar. Oyun, klasik *The World's Hardest Game* esinlenerek geliştirilmiş bağımsız bir yapımdır.
 
-Bu proje sadece bir oyun değil, aynı zamanda ileri seviye Frontend yeteneklerinin bir göstergesidir:
+## Özellikler
 
-* **Custom Game Loop:** `requestAnimationFrame` kullanılarak oluşturulan 60 FPS oyun döngüsü.
-* **State Management:** React'in `useState` ve `useRef` hook'ları ile anlık durum yönetimi.
-* **Collision Detection:** Matematiksel algoritmalarla yazılmış anlık çarpışma kontrol sistemi.
-* **Responsive Design:** Tailwind CSS ile oluşturulmuş modern arayüz.
+- **10 bölüm:** Dikey, yatay ve dairesel hareket desenli engeller
+- **Jeton ve mağaza:** Bölümlerde toplanan jetonlarla yeni karakter renkleri satın alınır (6 karakter)
+- **Özel oyun motoru:** Hazır oyun kütüphanesi kullanılmadan, HTML5 Canvas ve `requestAnimationFrame` döngüsüyle yazıldı
+- **Çarpışma algılama:** Duvar, engel ve jeton için matematiksel çarpışma kontrolü
+- **React durum yönetimi:** Menü, oyun, mağaza ve bölüm geçiş ekranları `useState` ve `useRef` ile yönetilir
 
-## 🛠️ Kurulum ve Çalıştırma
+## Kontroller
 
-Projeyi yerel ortamınızda test etmek için:
+| Eylem | Tuş |
+|---|---|
+| Hareket | Yön tuşları veya W A S D |
+| Yeniden başlama | Otomatik (engele çarpınca bölüm başa döner) |
 
-1.  Repoyu klonlayın:
-    ```bash
-    git clone [https://github.com/Gunduzy12/World-s-Hardest-Game.git](https://github.com/Gunduzy12/World-s-Hardest-Game.git)
-    cd World-s-Hardest-Game
-    ```
+## Kurulum
 
-2.  Paketleri yükleyin:
-    ```bash
-    npm install
-    ```
+```bash
+git clone https://github.com/yusufgunduz-dev/World-s-Hardest-Game.git
+cd World-s-Hardest-Game
+npm install
+npm run dev
+```
 
-3.  Başlatın:
-    ```bash
-    npm run dev
-    ```
+Üretim derlemesi için `npm run build`, derlemeyi denemek için `npm run preview`.
 
-## 🕹️ Kontroller
+## Proje Yapısı
 
-* **Hareket:** Yön Tuşları (⬆️ ⬇️ ⬅️ ➡️) veya W-A-S-D
-* **Yeniden Başlat:** Otomatik (Ölünce level başa döner)
+```
+App.tsx                          Oyun durumları ve ekran akışı
+components/Game.tsx              Canvas oyun döngüsü, hareket ve çarpışma
+components/CharacterSelectScreen.tsx   Karakter mağazası
+constants.ts                     Bölüm verileri, renkler ve karakterler
+types.ts                         Tip tanımları
+```
 
-## 🤝 Katkıda Bulunma
+## Lisans
 
-Projeyi geliştirmek, yeni leveller eklemek veya algoritmayı optimize etmek isterseniz Pull Request gönderebilirsiniz.
+[MIT](LICENSE)
 
-## 📄 Lisans
+---
 
-Bu proje [MIT License](LICENSE) altında lisanslanmıştır.
+<sub>Geliştirici: [Yusuf Gündüz](https://github.com/yusufgunduz-dev) · [Revolasoft](https://revolasoft.com)</sub>
